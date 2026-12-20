@@ -1,6 +1,6 @@
-export default function Button({ text = "Default Button" }) {
+export default function AlertButton({ message, text = "Default Button" }) {
   function handleClick() {
-    alert("Button Clicked!");
+    alert(message);
   }
 
   return (
