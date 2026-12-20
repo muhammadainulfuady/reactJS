@@ -1,6 +1,6 @@
 export default function HelloWorld() {
   const props = {
-    title: "Hello world",
+    title: "learning by doing reactjs",
   };
   return (
     <div className="bg-white border border-stone-200 rounded-xl p-6 sm:p-8">
