@@ -3,7 +3,7 @@ export default function HelloWorld() {
     title: "Hello world",
   };
   return (
-    <div>
+    <div className="bg-white border border-stone-200 rounded-xl p-6 sm:p-8">
       <HeaderHelloWorld {...props} />
       <ParagraphHelloWorld />
     </div>
@@ -13,12 +13,18 @@ export default function HelloWorld() {
 function HeaderHelloWorld({ title = "Default value" }) {
   return (
     <>
-      <h1>{title.toUpperCase()}</h1>
+      <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-emerald-700">
+        {title.toUpperCase()}
+      </h1>
     </>
   );
 }
 
 function ParagraphHelloWorld() {
   const message = "Welcome to the Hello World application!";
-  return <p>{message.toLowerCase()}</p>;
+  return (
+    <p className="mt-2 text-base leading-relaxed text-stone-600">
+      {message.toLowerCase()}
+    </p>
+  );
 }

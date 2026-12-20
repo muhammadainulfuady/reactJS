@@ -1,5 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import "../App.css";
 import HelloWorld from "./HelloWorld.jsx";
 import Container from "./Container.jsx";
 import TodoList from "../todolist/TodoList.jsx";
