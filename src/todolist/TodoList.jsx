@@ -27,12 +27,10 @@ export default function TodoList() {
     },
   ];
   return (
-    <>
-      <ul>
-        {todos.map((todo, index) => (
-          <Todo key={index} {...todo} />
-        ))}
-      </ul>
-    </>
+    <ul className="space-y-3">
+      {todos.map((todo, index) => (
+        <Todo key={index} {...todo} />
+      ))}
+    </ul>
   );
 }
