@@ -1,16 +1,43 @@
-# React + Vite
+# Belajar React Dasar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repository latihan untuk mempelajari konsep dasar React dengan Vite dan Tailwind CSS.
 
-Currently, two official plugins are available:
+## Teknologi yang Digunakan
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** (`react`, `react-dom`)
+- **Vite** (`vite`, `@vitejs/plugin-react`)
+- **Tailwind CSS v4** (`tailwindcss`, `@tailwindcss/vite`)
+- **Lucide React** (`lucide-react`) untuk ikon
+- **ESLint** (`eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`)
 
-## React Compiler
+## Struktur Latihan (`src/`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/hello-world/`: Komponen dasar, JSX, layout `Container`, dan prop `children` (`HelloWorld.jsx`, `Container.jsx`, `main.jsx`)
+- `src/todolist/`: Rendering list dengan `.map()`, `key`, spread props, dan conditional rendering (`TodoList.jsx`, `Todo.jsx`)
+- `src/table/`: Komponen tabel dan pemisahan baris (`Table.jsx`, `Row.jsx`)
+- `src/button/`: Event handling `onClick`, custom handler props, dan event propagation (`AlertButton.jsx`, `MyButton.jsx`, `Toolbar.jsx`)
+- `src/form/`: Event handling pada form dengan `e.preventDefault()` (`SearchForm.jsx`)
 
-## Expanding the ESLint configuration
+## Halaman yang Tersedia
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `/`: Entry bawaan (`index.html` -> `src/main.jsx`)
+- `/hello-world.html`: Halaman latihan komponen React dasar (`hello-world.html` -> `src/hello-world/main.jsx`)
+
+## Perintah Menjalankan
+
+```bash
+# Install dependencies
+npm install
+
+# Jalankan server development
+npm run dev
+
+# Cek lint
+npm run lint
+
+# Build untuk produksi
+npm run build
+
+# Preview hasil build
+npm run preview
+```
