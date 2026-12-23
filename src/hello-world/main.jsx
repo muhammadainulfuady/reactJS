@@ -9,6 +9,7 @@ import AlertButton from "../button/AlertButton.jsx";
 import MyButton from "../button/MyButton.jsx";
 import Toolbar from "../button/Toolbar.jsx";
 import SearchForm from "../form/SearchForm.jsx";
+import SayHelloForm from "../form/SayHelloForm.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -16,7 +17,7 @@ createRoot(document.getElementById("root")).render(
       <HelloWorld />
       <TodoList />
       <Table />
-      
+
       <div className="flex flex-wrap gap-3">
         <AlertButton text="Click me" message="You click me" />
         <AlertButton text="Click you" message="You click you" />
@@ -33,6 +34,8 @@ createRoot(document.getElementById("root")).render(
       />
 
       <SearchForm />
+
+      <SayHelloForm />
     </Container>
   </StrictMode>,
 );
