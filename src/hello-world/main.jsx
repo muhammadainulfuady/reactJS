@@ -10,6 +10,7 @@ import MyButton from "../button/MyButton.jsx";
 import Toolbar from "../button/Toolbar.jsx";
 import SearchForm from "../form/SearchForm.jsx";
 import SayHelloForm from "../form/SayHelloForm.jsx";
+import Counter from "../form/Counter.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -36,6 +37,9 @@ createRoot(document.getElementById("root")).render(
       <SearchForm />
 
       <SayHelloForm />
+
+      <Counter />
+      <Counter />
     </Container>
   </StrictMode>,
 );
