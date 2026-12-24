@@ -14,6 +14,7 @@ export default defineConfig({
       input: {
         inex: "index.html",
         helloWorld: "hello-world.html",
+        contact: "contact.html",
       },
     },
   },
